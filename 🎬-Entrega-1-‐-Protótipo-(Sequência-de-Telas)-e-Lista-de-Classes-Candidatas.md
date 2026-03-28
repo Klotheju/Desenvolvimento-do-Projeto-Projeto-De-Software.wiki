@@ -4,14 +4,16 @@
 
 O protótipo mostra o **fluxo principal (caminho feliz)** do caso de uso, mostrando:
 
-   1º) **Tela de Login** → Autenticação do usuário
+   1º) **Tela de Cadastro** → Inserção do Nome Completo e Número de Telefone do Cliente
 
-   2º) **Tela Principal** → Dashboard com opções de navegação
+   2º) **Tela de Autenticação** → Autenticação do cliente
 
-   3º) **Tela de Cadastro** → Inserção de novos registros
+   3º) **Tela de Consulta do Plano** → Escolha e Listagem dos Planos e Seus Respectivos Preços e Benefícios
 
-   4º) **Tela de Consulta** → Listagem e filtros
+   4º) **Tela de Seleção dos Produtos da Cesta** → Escolha e Confirmação dos Produtos
 
-   5º) **Tela de Edição** → Alteração de registros
+   5º) **Tela de Confirmação dos Produtos e Cadastro do Endereço do Cliente** →  Escolha o Endereço de Entrega e Confirme os Produtos Escolhidos
 
-   6º) **Confirmação de Sucesso** → Feedback ao usuário
+   6º) **Tela de Status da Compra** → Mostra ao Usuário o Status da Compra, o Valor Total da Assinatura e a Informação para o Pagamento via Cartão de Crédito
+
+   7º) **Confirmação de Sucesso** → Feedback ao Usuário do Pagamento Aprovado, Previsão de Chegada da Cesta e Exibe o Número de Protocolo do Usuário
