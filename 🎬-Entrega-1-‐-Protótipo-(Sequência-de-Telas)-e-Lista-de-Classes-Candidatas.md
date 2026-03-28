@@ -24,11 +24,17 @@ Durante a análise e realização do protótipo, identificamos as classes candid
 
 DOMÍNIO:
 ├── Usuario
+
 ├── Cliente
+|
 ├── Produto
+|
 ├── Pedido
+|
 ├── ItemPedido
+|
 ├── Categoria
+|
 └── Endereco
 
 
