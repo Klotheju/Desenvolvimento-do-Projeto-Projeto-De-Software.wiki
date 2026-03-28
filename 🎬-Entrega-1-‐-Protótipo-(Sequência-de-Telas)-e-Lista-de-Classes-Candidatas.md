@@ -15,36 +15,3 @@ O protótipo mostra o **fluxo principal (caminho feliz)** do caso de uso, mostra
    5º) **Tela de Edição** → Alteração de registros
 
    6º) **Confirmação de Sucesso** → Feedback ao usuário
-
-
-**Lista de Classes Candidatas Identificadas**
-
-Durante a análise e realização do protótipo, identificamos as classes candidatas a seguir:
-
-
-DOMÍNIO:
-├── Usuario
-
-├── Cliente
-|
-├── Produto
-|
-├── Pedido
-|
-├── ItemPedido
-|
-├── Categoria
-|
-└── Endereco
-
-
-SERVIÇO:
-├── UsuarioService
-├── PedidoService
-└── ProdutoService
-
-
-REGRAS DE NEGÓCIO:
-├── ValidadorCpf
-├── CalculadoraFrete
-└── GeradorRelatorio
