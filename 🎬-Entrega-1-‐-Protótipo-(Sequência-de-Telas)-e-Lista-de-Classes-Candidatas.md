@@ -1,4 +1,4 @@
-*Protótipo - Sequência de Telas*
+**Protótipo - Sequência de Telas**
 
 Protótipo (Sequência de Telas).pdf
 
