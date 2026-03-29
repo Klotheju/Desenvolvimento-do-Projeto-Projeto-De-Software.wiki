@@ -15,3 +15,5 @@ O diagrama segue o **estilo do Material de Apoio** e representa:
         Agregação (Usuario ↔ Endereco)
         Associação (Produto ↔ Categoria)
     **Herança:** Classe abstrata Pessoa → Cliente e Funcionario
+
+**[Retorno ao Índice](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/wiki/Wiki-do-Projeto-%E2%80%90-Desenvolvimento-do-Projeto-N1)**
