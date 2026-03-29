@@ -24,18 +24,23 @@ Produto (Frutas, Legumes, Verduras)
 **Relacionamentos:**
 
 Composição (Assinatura ↔ Confirmacao) - Ciclo de Vida Dependente
+
 Composição (Cesta ↔ ItemCesta) - Itens Não Existem Sem Cesta
 
 **Herança:**
 
 Pagamento → Cartao, Boleto
+
 Catalogo → Produto
 
 **Cardinalidades:**
 
 Assinante 1 → 0..* Assinatura (Um Cliente Pode Ter Várias Assinaturas)
+
 Assinatura 1 → 0..* Pedido (Uma Assinatura Gera Nenhum ou Vários Pedidos)
+
 Cesta 1 → * ItemCesta (Uma Cesta Contém Vários Itens)
+
 Pedido 1 → 0..1 Pagamento (Pagamento Pode Estar Pendente)
 
 **[Retornar ao Índice](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/wiki/Wiki-do-Projeto-%E2%80%90-Desenvolvimento-do-Projeto-N1)**
