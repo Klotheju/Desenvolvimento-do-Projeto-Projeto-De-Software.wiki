@@ -4,7 +4,7 @@
 
 **Descrição do Diagrama de Classes do Domínio**
 
-O diagrama segue o **estilo do Material de Apoio** e representa:
+O diagrama segue o **roteiro do [Material de Apoio - Como Construir um diagrama de Classes](https://graduacao.mackenzie.br/mod/resource/view.php?id=917607)** e representa:
 🎯 **Entidades Principais:**
 
 ✨ **Características do Modelo:**
