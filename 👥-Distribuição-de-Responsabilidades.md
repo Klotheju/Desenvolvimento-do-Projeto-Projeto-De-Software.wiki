@@ -6,7 +6,7 @@
 | Cauã | Fazer, Organizar e Entregar no Moodle a Wiki do GitHub e os Arquivos Necessários |
 | Cauã | Elaborar um Protótipo (Sequência de Telas) |
 | Cauã | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
-
+| Cauã | Editar O Diagrama de Classes de Domínio Para A Versão Final |
 🔗 Repositório GitHub
 
 **[Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/)**
