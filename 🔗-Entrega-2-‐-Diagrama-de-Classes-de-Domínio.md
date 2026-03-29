@@ -22,6 +22,7 @@ Produto (Frutas, Legumes, Verduras)
 ✨ **Características do Modelo:**
 
 **Relacionamentos:**
+
 Composição (Assinatura ↔ Confirmacao) - Ciclo de Vida Dependente
 Composição (Cesta ↔ ItemCesta) - Itens Não Existem Sem Cesta
 
@@ -31,6 +32,7 @@ Pagamento → Cartao, Boleto
 Catalogo → Produto
 
 **Cardinalidades:**
+
 Assinante 1 → 0..* Assinatura (Um Cliente Pode Ter Várias Assinaturas)
 Assinatura 1 → 0..* Pedido (Uma Assinatura Gera Nenhum ou Vários Pedidos)
 Cesta 1 → * ItemCesta (Uma Cesta Contém Vários Itens)
