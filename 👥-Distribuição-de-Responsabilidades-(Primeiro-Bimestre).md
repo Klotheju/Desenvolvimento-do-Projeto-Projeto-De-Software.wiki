@@ -12,4 +12,4 @@
 
 **[Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/)**
 
-**[Retornar ao Índice](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/Wiki-do-Projeto-%E2%80%90-Desenvolvimento-do-Projeto)**
+**[Retornar ao Índice](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/Wiki-do-Projeto-%E2%80%90-Desenvolvimento-do-Projeto-(Projeto-De-Software))**
