@@ -18,7 +18,7 @@ O protótipo mostra o **fluxo principal (caminho feliz)** do caso de uso, mostra
 
    7º) **Confirmação de Sucesso** → Feedback ao Usuário do Pagamento Aprovado, Previsão de Chegada da Cesta e Exibe o Número de Protocolo do Usuário
 
-**Lista De Classes Candidatas**
+**Lista De Substantivos De Classes Candidatas**
 
 | Tipos De Classes Candidatas | Classes Candidatas |
 | --- | --- |
