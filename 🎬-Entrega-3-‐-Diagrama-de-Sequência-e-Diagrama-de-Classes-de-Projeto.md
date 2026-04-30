@@ -4,7 +4,7 @@
 
 **Caso De Uso**
 
-**[Caso De Uso](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/CasoDeUso.jpeg)**
+**[Caso De Uso](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/IMG-20260430-WA0008.jpg)**
 
 **Diagrama de Sequência**
 
