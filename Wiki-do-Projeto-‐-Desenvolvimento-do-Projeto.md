@@ -12,7 +12,7 @@
 
 **[2º Vídeo Explicativo]()**
 
-**[2º Distribuição de Responsabilidades]()**
+**[2º Distribuição de Responsabilidades](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%91%A5-Distribui%C3%A7%C3%A3o-de-Responsabilidades-(Segundo-Bimestre))**
 
 **[Entrega 3 ‐ Diagrama de Sequência e Diagrama de Classes de Projeto](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%AC-Entrega-3-%E2%80%90-Diagrama-de-Sequ%C3%AAncia-e-Diagrama-de-Classes-de-Projeto)**
 
