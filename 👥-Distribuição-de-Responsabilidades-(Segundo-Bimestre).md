@@ -1,1 +1,14 @@
-a
+| Membros | Responsabilidades |
+| --- | --- |
+| Bia | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
+| Bia | Edição do VídeoExplicativo.mp4 |
+| Bia | Fazer O Caso De Uso |
+| Cauã | Ajustar A Wiki |
+| Cauã | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
+| Cauã | Fazer O Diagrama De Sequência Com Base No Caso De Uso|
+
+🔗 Repositório GitHub
+
+**[Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/)**
+
+**[Retornar ao Índice](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/Wiki-do-Projeto-%E2%80%90-Desenvolvimento-do-Projeto)**
