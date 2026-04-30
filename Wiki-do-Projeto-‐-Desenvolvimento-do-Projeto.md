@@ -4,7 +4,7 @@
 
 **[Entrega 1 - Protótipo (Sequência de Telas) e Lista de Classes Candidatas](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%AC-Entrega-1-%E2%80%90-Prot%C3%B3tipo-(Sequ%C3%AAncia-de-Telas)-e-Lista-de-Substantivos-De-Classes-Candidatas)**
 
-**[Entrega 2 - Diagrama de Classes de Domínio](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/wiki/%F0%9F%94%97-Entrega-2-%E2%80%90-Diagrama-de-Classes-de-Dom%C3%ADnio)**
+**[Entrega 2 - Diagrama de Classes de Domínio](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%94%97-Entrega-2-%E2%80%90-Diagrama-de-Classes-de-Dom%C3%ADnio)**
 
 **[Vídeo Explicativo](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/wiki/%F0%9F%8E%A5-V%C3%ADdeo-Explicativo-%E2%80%90-N1-Completa)**
 
