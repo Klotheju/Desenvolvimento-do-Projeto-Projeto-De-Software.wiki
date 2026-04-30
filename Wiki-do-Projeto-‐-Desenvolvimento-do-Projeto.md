@@ -12,6 +12,8 @@
 
 📋 Índice (Segundo Bimestre)
 
+**[Entrega 3 - ](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%AC-Entrega-3-%E2%80%90-Diagrama-de-Sequ%C3%AAncia-e-Diagrama-de-Classes-de-Projeto)**
+
 🔗 Repositório GitHub
 
 **[Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/)**
