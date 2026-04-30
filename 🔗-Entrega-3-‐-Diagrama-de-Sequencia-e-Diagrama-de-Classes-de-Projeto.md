@@ -1,0 +1,1 @@
+**[Diagrama de Sequência](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeSequenciaCompletoTALVEZ.drawio.png)**
