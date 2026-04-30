@@ -1,6 +1,6 @@
 **Diagrama de Classes do Domínio**
 
-**[DiagramaDeClassesDoDomínioCOMPLETO.png](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/blob/main/DiagramaDeClassesDoDom%C3%ADnioCOMPLETO.png)**
+**[DiagramaDeClassesDoDomínioCOMPLETO.drawio.png](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/blob/main/DiagramaDeClassesDoDom%C3%ADnioCOMPLETO.png)**
 
 **Descrição do Diagrama de Classes do Domínio**
 
