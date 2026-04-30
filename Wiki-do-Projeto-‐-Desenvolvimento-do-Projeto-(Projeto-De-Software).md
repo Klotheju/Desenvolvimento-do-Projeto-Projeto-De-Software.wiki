@@ -2,7 +2,7 @@
 
 **[1º Vídeo Explicativo](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%A5-V%C3%ADdeo-Explicativo-%E2%80%90-N1-Completa)**
 
-**[1º Distribuição de Responsabilidades](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%91%A5-Distribui%C3%A7%C3%A3o-de-Responsabilidades)**
+**[1º Distribuição de Responsabilidades](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%91%A5-Distribui%C3%A7%C3%A3o-de-Responsabilidades-(Primeiro-Bimestre))**
 
 **[Entrega 1 - Protótipo (Sequência de Telas) e Lista de Classes Candidatas](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%AC-Entrega-1-%E2%80%90-Prot%C3%B3tipo-(Sequ%C3%AAncia-de-Telas)-e-Lista-de-Substantivos-De-Classes-Candidatas)**
 
