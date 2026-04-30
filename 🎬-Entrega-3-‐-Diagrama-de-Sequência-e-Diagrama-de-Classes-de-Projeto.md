@@ -8,7 +8,7 @@
 
 **Diagrama de Sequência**
 
-**[Diagrama de Sequência](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeSequencia.jpg)**
+**[Diagrama de Sequência](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeSequenciaCompleto00.jpg)**
 
 **Diagrama de Classes de Projeto**
 
