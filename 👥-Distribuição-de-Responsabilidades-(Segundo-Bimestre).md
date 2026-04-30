@@ -7,6 +7,7 @@
 | Cauã | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
 | Cauã | Fazer O Diagrama De Sequência Com Base No Caso De Uso |
 | Cauã | Ajustar Entrega Anterior Conforme Comentários (Lista De Substantivos De Classes Candidatas Identificadas) |
+
 🔗 Repositório GitHub
 
 **[Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/)**
