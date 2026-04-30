@@ -16,6 +16,7 @@
 
 **[2º Vídeo Explicativo]()**
 
+**[2º Distribuição de Responsabilidades]()**
 
 🔗 Repositório GitHub
 
