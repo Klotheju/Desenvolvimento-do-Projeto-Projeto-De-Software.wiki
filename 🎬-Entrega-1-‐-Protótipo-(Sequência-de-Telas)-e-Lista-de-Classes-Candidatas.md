@@ -22,33 +22,33 @@ O protótipo mostra o **fluxo principal (caminho feliz)** do caso de uso, mostra
 
 | Tipos De Classes Candidatas | Classes Candidatas |
 | --- | --- |
-| 1. Atores/Usuários | Assinante |
-| 1. Atores/Usuários | Operadora de Cartão de Crédito |
-| 2. Entidades Principais | Sistema |
-| 2. Entidades Principais | Plano de Assinatura |
-| 2. Entidades Principais | Catálogo de Produtos da Semana |
-| 2. Entidades Principais | Cesta de Produtos da Semana |
-| 2. Entidades Principais | Compra Semanal |
-| 2. Entidades Principais | Endereço de Entrega |
-| 2. Entidades Principais | Preferências de Entrega |
-| 2. Entidades Principais | Dados do Pagamento |
-| 2. Entidades Principais | Número de Protocolo |
-| 2. Entidades Principais | Protocolo da Assinatura |
-| 3. Produtos | Produto |
-| 3. Produtos | Fruta |
-| 3. Produtos | Legume |
-| 3. Produtos | Verdura |
-| 4. Dados de Validação/Confirmação | Número de Celular |
-| 4. Dados de Validação/Confirmação | Código de Confirmação (SMS) |
-| 4. Dados de Validação/Confirmação | Informações do Assinante |
-| 4. Dados de Validação/Confirmação | Dados do Cartão de Crédito |
-| 5. Estados/Status | Status da Compra |
-| 5. Estados/Status | Status da Assinatura |
-| 5. Estados/Status | Status da Cesta |
-| 6. Relacionamentos/Opções | Opções de Plano de Assinatura |
-| 6. Relacionamentos/Opções | Quantidades de Fruta |
-| 6. Relacionamentos/Opções | Quantidades de Legumes |
-| 6. Relacionamentos/Opções | Quantidades de Verduras |
+| 1º Atores/Usuários | Assinante |
+| 1º Atores/Usuários | Operadora de Cartão de Crédito |
+| 2º Entidades Principais | Sistema |
+| 2º Entidades Principais | Plano de Assinatura |
+| 2º Entidades Principais | Catálogo de Produtos da Semana |
+| 2º Entidades Principais | Cesta de Produtos da Semana |
+| 2º Entidades Principais | Compra Semanal |
+| 2º Entidades Principais | Endereço de Entrega |
+| 2º Entidades Principais | Preferências de Entrega |
+| 2º Entidades Principais | Dados do Pagamento |
+| 2º Entidades Principais | Número de Protocolo |
+| 2º Entidades Principais | Protocolo da Assinatura |
+| 3º Produtos | Produto |
+| 3º Produtos | Fruta |
+| 3º Produtos | Legume |
+| 3º Produtos | Verdura |
+| 4º Dados de Validação/Confirmação | Número de Celular |
+| 4º Dados de Validação/Confirmação | Código de Confirmação (SMS) |
+| 4º Dados de Validação/Confirmação | Informações do Assinante |
+| 4º Dados de Validação/Confirmação | Dados do Cartão de Crédito |
+| 5º Estados/Status | Status da Compra |
+| 5º Estados/Status | Status da Assinatura |
+| 5º Estados/Status | Status da Cesta |
+| 6º Relacionamentos/Opções | Opções de Plano de Assinatura |
+| 6º Relacionamentos/Opções | Quantidades de Fruta |
+| 6º Relacionamentos/Opções | Quantidades de Legumes |
+| 6º Relacionamentos/Opções | Quantidades de Verduras |
 
 🔗 Repositório GitHub
 
