@@ -8,9 +8,7 @@
 
 **Diagrama de Classes de Projeto**
 
-**[DiagramaDeClassesProjeto.drawio.png](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeClassesProjeto.drawio.png)**
-
-**📊 Correspondência com Protótipo (Telas 1→7):**
+**[Diagrama De Classes De Projeto](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeClassesProjeto.drawio.png)**
 
 🔗 Repositório GitHub
 
