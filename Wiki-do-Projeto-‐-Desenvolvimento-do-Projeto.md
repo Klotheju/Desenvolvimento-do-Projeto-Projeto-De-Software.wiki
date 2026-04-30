@@ -11,3 +11,7 @@
 **[Distribuição de Responsabilidades](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/wiki/%F0%9F%91%A5-Distribui%C3%A7%C3%A3o-de-Responsabilidades)**
 
 📋 Índice (Segundo Bimestre)
+
+🔗 Repositório GitHub
+
+**[Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/)**
