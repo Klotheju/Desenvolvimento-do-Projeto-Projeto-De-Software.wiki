@@ -8,7 +8,7 @@
 
 **[Vídeo Explicativo](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%A5-V%C3%ADdeo-Explicativo-%E2%80%90-N1-Completa)**
 
-**[Distribuição de Responsabilidades](https://github.com/Tchamao/Desenvolvimento-do-Projeto-N1-Projeto-De-Software/wiki/%F0%9F%91%A5-Distribui%C3%A7%C3%A3o-de-Responsabilidades)**
+**[Distribuição de Responsabilidades](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%91%A5-Distribui%C3%A7%C3%A3o-de-Responsabilidades)**
 
 📋 Índice (Segundo Bimestre)
 
