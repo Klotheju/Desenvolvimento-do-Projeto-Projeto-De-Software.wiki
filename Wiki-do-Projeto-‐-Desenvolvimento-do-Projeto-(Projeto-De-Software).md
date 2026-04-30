@@ -16,7 +16,7 @@
 
 **[Entrega 3 ‐ Diagrama de Sequência e Diagrama de Classes de Projeto](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%AC-Entrega-3-%E2%80%90-Diagrama-de-Sequ%C3%AAncia-e-Diagrama-de-Classes-de-Projeto)**
 
-**[Entrega 4 - Implementação do Cenário do Caso de Uso (Java)]()**
+**[Entrega 4 - Implementação do Cenário do Caso de Uso (Java)](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/wiki/%F0%9F%8E%AC-Entrega-4-%E2%80%90-Implementa%C3%A7%C3%A3o-do-Cen%C3%A1rio-do-Caso-de-Uso-(Java))**
 
 🔗 Repositório GitHub
 
