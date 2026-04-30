@@ -2,6 +2,10 @@
 
 ⏱️ **Cenário:** Assinatura de Serviço de Feira
 
+**Caso De Uso**
+
+**[Caso De Uso](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/CasoDeUso.jpeg)**
+
 **Diagrama de Sequência**
 
 **[Diagrama de Sequência](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeSequenciaCompleto00.drawio.png)**
