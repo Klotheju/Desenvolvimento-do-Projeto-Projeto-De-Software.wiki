@@ -3,6 +3,7 @@
 | Bia | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
 | Bia | Edição do VídeoExplicativo.mp4 |
 | Bia | Fazer O Caso De Uso |
+| Bia | Fazer O Diagrama De Classe De Projeto Com Base No Diagrama De Sequência |
 | Cauã | Ajustar A Wiki |
 | Cauã | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
 | Cauã | Fazer O Diagrama De Sequência Com Base No Caso De Uso |
