@@ -12,7 +12,7 @@
 
 **Diagrama de Classes de Projeto**
 
-**[Diagrama De Classes De Projeto](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeClassesProjeto.drawio.png)**
+**[Diagrama De Classes De Projeto](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeClassesDeProjeto.jpg)**
 
 🔗 Repositório GitHub
 
