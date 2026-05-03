@@ -1,6 +1,6 @@
 **Diagrama de Classes do Domínio**
 
-**[Diagrama De Classes De Domínio](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeClassesDeDom%C3%ADnio.drawio.png)**
+**[Diagrama De Classes De Domínio](https://github.com/Klotheju/Desenvolvimento-do-Projeto-Projeto-De-Software/blob/main/DiagramaDeClassesDeDom%C3%ADnio.png)**
 
 **Descrição do Diagrama de Classes do Domínio**
 
