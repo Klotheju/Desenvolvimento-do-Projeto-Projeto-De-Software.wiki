@@ -7,7 +7,7 @@
 | Cauã | Ajustar A Wiki |
 | Cauã | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
 | Cauã | Fazer O Diagrama De Sequência Com Base No Caso De Uso |
-| Cauã | Ajustar Entrega Anterior Conforme Comentários (Lista De Substantivos De Classes Candidatas Identificadas) |
+| Cauã | Ajustar Entrega Anterior Conforme Comentários (Lista De Substantivos De Classes Candidatas Identificadas E Diagrama De Classes De Domínio) |
 | Cauã | Fazer A Implementação Prática Em Java |
 
 🔗 Repositório GitHub
