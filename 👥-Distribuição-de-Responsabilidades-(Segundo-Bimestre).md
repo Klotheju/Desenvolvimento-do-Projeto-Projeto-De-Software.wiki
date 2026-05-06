@@ -8,6 +8,7 @@
 | Cauã | Explicar a Sua Respectiva Distribuição de Responsabilidade no Vídeo Explicativo e Apresentar Sua Parte |
 | Cauã | Fazer O Diagrama De Sequência Com Base No Caso De Uso |
 | Cauã | Ajustar Entrega Anterior Conforme Comentários (Lista De Substantivos De Classes Candidatas Identificadas) |
+| Cauã | Fazer A Implementação Prática Em Java |
 
 🔗 Repositório GitHub
 
