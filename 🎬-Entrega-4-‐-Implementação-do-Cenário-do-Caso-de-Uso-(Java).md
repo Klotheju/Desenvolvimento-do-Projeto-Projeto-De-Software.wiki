@@ -10,7 +10,7 @@
 
 00:00 - 01:06 - Apresentação da Bia e suas responsabilidades (Caso De Uso e Diagrama De Classe De Domínio)
 
-01:06 - 07:02 - Apresentação do Cauã e suas responsabilidades (Ajuste Da Wiki, Diagrama De Sequência, Código em Java Visão Geral: UML → Código → Execução
+01:06 - 07:02 - Apresentação do Cauã e suas responsabilidades (Ajuste Da Wiki, Diagrama De Sequência, Código em Java - Visão Geral: UML → Código → Execução
 
 🔗 Links do Repositório
 
