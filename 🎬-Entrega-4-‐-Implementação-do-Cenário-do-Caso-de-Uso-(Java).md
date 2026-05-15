@@ -1,22 +1,16 @@
 **▶️ Implementação Completa**
 
-⏱️ **Duração do Vídeo:** XX:XX
+⏱️ **Duração do Vídeo:** 7:02
 
 **🎥 Vídeo Explicativo - Código + UML + Execução**
 
-**[Video Da Implementação Do Cenário Do Caso De Uso (Java)]()**
+**[Video Da Implementação Do Cenário Do Caso De Uso (Java)](https://youtube.com/Ij_RyMbIfLc)**
 
 **📋 Índice Temporal do Vídeo**
 
-00:00 - XX:XX - Apresentação do grupo e divisão de tarefas e responsabilidades
+00:00 - 01:06 - Apresentação da Bia e suas responsabilidades (Caso De Uso e Diagrama De Classe De Domínio)
 
-XX:XX - XX:XX - Visão Geral: UML → Código → Execução
-
-XX:XX - XX:XX - Camada de Entidades (Domínio) + Persistência CSV
-
-XX:XX - XX:XX - Execução ao Vivo - Fluxo Completo (Telas 1→7)
-
-XX:XX - XX:XX - Testes Unitários + Validações
+01:06 - 07:02 - Apresentação do Cauã e suas responsabilidades (Ajuste Da Wiki, Diagrama De Sequência, Código em Java Visão Geral: UML → Código → Execução
 
 🔗 Links do Repositório
 
