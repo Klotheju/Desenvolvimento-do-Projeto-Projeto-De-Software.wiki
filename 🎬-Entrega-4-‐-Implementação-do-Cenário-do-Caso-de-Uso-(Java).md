@@ -4,7 +4,7 @@
 
 **🎥 Vídeo Explicativo - Código + UML + Execução**
 
-**[Video Da Implementação Do Cenário Do Caso De Uso (Java)](https://youtube.com/Ij_RyMbIfLc)**
+**[Video Da Implementação Do Cenário Do Caso De Uso (Java)](https://youtu.be/Ij_RyMbIfLc?si=Kc_ZnMe39MLy1aWb)**
 
 **📋 Índice Temporal do Vídeo**
 
